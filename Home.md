@@ -42,6 +42,6 @@ There are some special requirements and not so great about GitOps that we could 
 - The approval process for changes
 - Control who can make changes to environments
 - Independent secret management
-
+- Automatic notification features via chat(Slack, MSTeams,..) or email, etc. 
 
  
