@@ -32,7 +32,3 @@ We can get the trace of whole process steps historically.
 
 ![aa](https://github.com/serafettinserafettin/DevOpsArchitect/blob/main/Continuous%20Delivery/env-pipeline.png)
 
-In this way, we have faster, more reliable, repeatable, and straightforward deployment processes.
-As of now, we do not have to use a static location. So, we can deploy the releases without location dependency
-Beyond that, we can reduce deployment risks, and time.
-We can get the trace of whole process steps historically.
