@@ -3,9 +3,8 @@ This solution provides a sample of the organizational structure of Continuous De
 
 ![](https://github.com/serafettinserafettin/DevOpsArchitect/blob/main/Continuous%20Delivery/env-test-prod.jpg)
 
-Today, we started to use deployment automation pipelines for our IBB Singlenode and Prod Helm chart release deployments.(mpower, mpay, mbattery, etc...)
-It is a milestone for our Continuous Delivery/Deployment Automation process.
-We are utilizing the advantages of the approaches such as:
+We are using automated deployment pipelines for our customers with Helm chart release deployments.(mpower, mpay, mbattery, etc...)
+The advantages of this solution:
 - GitOps repositories: Automatic updates with git commits. A new change triggers the deployment pipeline automatically.  
 - Single source of truth: Relevant GitLab Repositories  
 - Push-Button(Synchronization) deployments with the improvements.[GitOps push approach]
