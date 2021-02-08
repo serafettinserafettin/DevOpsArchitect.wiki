@@ -1,5 +1,5 @@
 This is an enterprise-level solution for our Continuous Delivery/Deployment Automation process.
-Regardin information  on this page shows an example of the organizational structure of Continuous Delivery.
+Regarding information  on this page shows an example of the organizational structure of Continuous Delivery.
 
 ![](https://github.com/serafettinserafettin/DevOpsArchitect/blob/main/Continuous%20Delivery/env-test-prod.jpg)
 
