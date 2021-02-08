@@ -33,7 +33,13 @@ We can get the trace of whole process steps historically.
 ![aa](https://github.com/serafettinserafettin/DevOpsArchitect/blob/main/Continuous%20Delivery/env-pipeline.png)
 
 There are some special requirements and not so great about GitOps that we could solve the pitfalls with this solution:
-- Lack of input validation/approvement/verification
+- Centralized management/orchestration
+- Lack of input validation/verification
+- Log of all pipeline steps changes
+- Description or configuration of environments stored in a declarative format
+- The approval process for changes
+- Control who can make changes to environments
+- Independent secret management
 
 
  
