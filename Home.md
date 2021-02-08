@@ -32,3 +32,8 @@ We can get the trace of whole process steps historically.
 
 ![aa](https://github.com/serafettinserafettin/DevOpsArchitect/blob/main/Continuous%20Delivery/env-pipeline.png)
 
+There are some special requirements and not so great about GitOps that we could solve the pitfalls with this solution:
+- Lack of input validation/approvement/verification
+
+
+ 
