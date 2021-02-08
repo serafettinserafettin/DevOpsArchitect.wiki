@@ -34,6 +34,8 @@ We can get the trace of whole process steps historically.
 
 There are some special requirements and not so great about GitOps that we could solve the pitfalls with this solution:
 - Centralized management/orchestration
+- Lack of end to end visibility
+- Programmatic updates/customizations
 - Lack of input validation/verification
 - Log of all pipeline steps changes
 - Description or configuration of environments stored in a declarative format
